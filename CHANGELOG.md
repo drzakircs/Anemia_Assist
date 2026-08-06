@@ -1,11 +1,191 @@
-# Changelog
-
-## 1.0.0 — 2026-07-30
-
-- Initial GitHub Pages release.
-- Added WHO 2024 haemoglobin interpretation.
-- Added calibrated browser-native CBC morphology-risk ensemble.
-- Added referral band and conformal prediction set.
-- Added local report generation and batch CSV analysis.
-- Added offline service worker.
-- Added model card, SRS, safety plan, deployment guide and tests.
+{
+  "logistic_oof": {
+    "accuracy": 0.907258064516129,
+    "balanced_accuracy": 0.9100923023336815,
+    "sensitivity": 0.8661616161616161,
+    "specificity": 0.9540229885057471,
+    "precision_ppv": 0.9554317548746518,
+    "npv": 0.8623376623376623,
+    "f1": 0.9086092715231788,
+    "mcc": 0.81897612063194,
+    "roc_auc": 0.9457868919075815,
+    "pr_auc": 0.9603814439143071,
+    "brier_score": 0.07791221291722232,
+    "log_loss": 0.2827272331430018,
+    "tn": 332,
+    "fp": 16,
+    "fn": 53,
+    "tp": 343,
+    "threshold": 0.5
+  },
+  "gradient_boosting_oof": {
+    "accuracy": 0.9112903225806451,
+    "balanced_accuracy": 0.9119644723092999,
+    "sensitivity": 0.9015151515151515,
+    "specificity": 0.9224137931034483,
+    "precision_ppv": 0.9296875,
+    "npv": 0.8916666666666667,
+    "f1": 0.9153846153846154,
+    "mcc": 0.8226405482953999,
+    "roc_auc": 0.9653394577963544,
+    "pr_auc": 0.9727222927220283,
+    "brier_score": 0.06187245985070538,
+    "log_loss": 0.21490567299229732,
+    "tn": 321,
+    "fp": 27,
+    "fn": 39,
+    "tp": 357,
+    "threshold": 0.5
+  },
+  "calibrated_ensemble_oof": {
+    "accuracy": 0.9193548387096774,
+    "balanced_accuracy": 0.9176245210727969,
+    "sensitivity": 0.9444444444444444,
+    "specificity": 0.8908045977011494,
+    "precision_ppv": 0.9077669902912622,
+    "npv": 0.9337349397590361,
+    "f1": 0.9257425742574258,
+    "mcc": 0.8383696565585972,
+    "roc_auc": 0.9644577963543481,
+    "pr_auc": 0.9719725934864806,
+    "brier_score": 0.06259092891451577,
+    "log_loss": 0.2186003224720841,
+    "tn": 310,
+    "fp": 38,
+    "fn": 22,
+    "tp": 374,
+    "threshold": 0.30499999999999994
+  },
+  "blend_weights": {
+    "logistic": 0.02,
+    "gradient_boosting": 0.98
+  },
+  "thresholds": {
+    "screening": {
+      "threshold": 0.18,
+      "accuracy": 0.885752688172043,
+      "balanced_accuracy": 0.8811825148032044,
+      "sensitivity": 0.952020202020202,
+      "specificity": 0.8103448275862069,
+      "precision_ppv": 0.8510158013544018,
+      "npv": 0.9368770764119602,
+      "f1": 0.8986889153754469,
+      "mcc": 0.7750238558167297,
+      "roc_auc": 0.9644577963543481,
+      "pr_auc": 0.9719725934864806,
+      "brier_score": 0.06259092891451577,
+      "log_loss": 0.2186003224720841,
+      "tn": 282,
+      "fp": 66,
+      "fn": 19,
+      "tp": 377
+    },
+    "balanced": {
+      "threshold": 0.30499999999999994,
+      "accuracy": 0.9193548387096774,
+      "balanced_accuracy": 0.9176245210727969,
+      "sensitivity": 0.9444444444444444,
+      "specificity": 0.8908045977011494,
+      "precision_ppv": 0.9077669902912622,
+      "npv": 0.9337349397590361,
+      "f1": 0.9257425742574258,
+      "mcc": 0.8383696565585972,
+      "roc_auc": 0.9644577963543481,
+      "pr_auc": 0.9719725934864806,
+      "brier_score": 0.06259092891451577,
+      "log_loss": 0.2186003224720841,
+      "tn": 310,
+      "fp": 38,
+      "fn": 22,
+      "tp": 374
+    },
+    "confirmation": {
+      "threshold": 0.61,
+      "accuracy": 0.9153225806451613,
+      "balanced_accuracy": 0.9176680599094391,
+      "sensitivity": 0.8813131313131313,
+      "specificity": 0.9540229885057471,
+      "precision_ppv": 0.9561643835616438,
+      "npv": 0.8759894459102903,
+      "f1": 0.9172141918528253,
+      "mcc": 0.8337434563482379,
+      "roc_auc": 0.9644577963543481,
+      "pr_auc": 0.9719725934864806,
+      "brier_score": 0.06259092891451577,
+      "log_loss": 0.2186003224720841,
+      "tn": 332,
+      "fp": 16,
+      "fn": 47,
+      "tp": 349
+    }
+  },
+  "referral_policy": {
+    "low": 0.29000000000000004,
+    "high": 0.71,
+    "coverage": 0.9126344086021505,
+    "accuracy": 0.9528718703976435,
+    "balanced_accuracy": 0.9538741848868432,
+    "sensitivity": 0.9393939393939394,
+    "specificity": 0.9683544303797469,
+    "precision_ppv": 0.9715099715099715,
+    "npv": 0.9329268292682927,
+    "f1": 0.9551820728291317,
+    "mcc": 0.9060910723927246,
+    "roc_auc": 0.9709697667119993,
+    "pr_auc": 0.977498935460849,
+    "brier_score": 0.04308561267323606,
+    "log_loss": 0.16986557828987475,
+    "tn": 306,
+    "fp": 10,
+    "fn": 22,
+    "tp": 341,
+    "threshold": 0.5
+  },
+  "bootstrap_95ci": {
+    "accuracy": {
+      "estimate": 0.9193548387096774,
+      "ci95_low": 0.8978494623655914,
+      "ci95_high": 0.9368279569892473
+    },
+    "balanced_accuracy": {
+      "estimate": 0.9176245210727969,
+      "ci95_low": 0.8961990595611284,
+      "ci95_high": 0.9356202107279693
+    },
+    "sensitivity": {
+      "estimate": 0.9444444444444444,
+      "ci95_low": 0.9191919191919192,
+      "ci95_high": 0.9646464646464646
+    },
+    "specificity": {
+      "estimate": 0.8908045977011494,
+      "ci95_low": 0.853448275862069,
+      "ci95_high": 0.9195402298850575
+    },
+    "f1": {
+      "estimate": 0.9257425742574258,
+      "ci95_low": 0.9057071960297767,
+      "ci95_high": 0.9417596034696406
+    },
+    "mcc": {
+      "estimate": 0.8383696565585972,
+      "ci95_low": 0.794832998323656,
+      "ci95_high": 0.8735156606068603
+    },
+    "roc_auc": {
+      "estimate": 0.9644577963543481,
+      "ci95_low": 0.9494029737025427,
+      "ci95_high": 0.9770918596888424
+    },
+    "pr_auc": {
+      "estimate": 0.9719725934864806,
+      "ci95_low": 0.9582900647178367,
+      "ci95_high": 0.9834846465716358
+    },
+    "brier_score": {
+      "estimate": 0.06259092891451577,
+      "ci95_low": 0.05043362494100682,
+      "ci95_high": 0.07683440317945664
+    }
+  }
+}

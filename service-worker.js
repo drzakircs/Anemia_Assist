@@ -1,4 +1,4 @@
-const CACHE = 'anemia-assist-v1.0.0';
+const CACHE = 'anemia-assist-v1.1.0';
 const ASSETS = [
   './', './index.html', './404.html', './manifest.webmanifest',
   './assets/css/styles.css', './assets/js/app.js', './assets/js/model.js',
