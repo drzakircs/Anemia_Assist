@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "required_files_checked": 14,
+  "html_ids": 59,
+  "javascript_id_references": 45,
+  "service_worker_assets": 11,
+  "model_records": 744,
+  "model_trees": 180,
+  "errors": [],
+  "browser_automation_note": "Chromium navigation was blocked by administrator policy in the build environment; HTTP asset checks and model/runtime tests passed."
+}

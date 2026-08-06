@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: AnemiaAssist
+type: software
+message: If you use this software in research, cite the software and the associated study.
+authors:
+  - family-names: Khan
+    given-names: Zakir
+    email: drzakircs@gmail.com
+version: 1.0.0
+date-released: 2026-07-30
+license: MIT
+repository-code: https://github.com/USERNAME/anemia-assist
+abstract: Browser-only CBC clinical decision-support research application with WHO haemoglobin interpretation, calibrated morphology-risk ensemble, selective referral, conformal uncertainty, and local reporting.
