@@ -1,0 +1,13 @@
+IMPORTANT
+=========
+This V3 package intentionally has NO .github/workflows directory.
+
+Before deployment, delete the previous repository file such as:
+  .github/workflows/pages.yml
+
+Then configure:
+  Settings > Pages > Source: Deploy from a branch
+  Branch: main
+  Folder: /docs
+
+Do not select GitHub Actions for this V3 package.

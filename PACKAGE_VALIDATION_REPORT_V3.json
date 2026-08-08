@@ -1,0 +1,31 @@
+{
+  "package_version": "1.2.0",
+  "deployment_mode": "GitHub Pages: Deploy from a branch, main /docs",
+  "custom_pages_workflow_present": false,
+  "status": "PASS",
+  "public_files_checked": 14,
+  "repository_files_checked": 8,
+  "html_ids": 59,
+  "javascript_id_references": 45,
+  "service_worker_precache_assets": 14,
+  "model_records": 744,
+  "model_trees": 180,
+  "errors": [],
+  "public_file_count": 14,
+  "public_size_bytes": 302879,
+  "project_subpath_http_smoke_test": {
+    "status": "PASS",
+    "simulated_path": "/anemia-assist/",
+    "urls_checked": 8,
+    "http_200": 8
+  },
+  "deployment_failure_removed": "No actions/deploy-pages workflow exists in V3.",
+  "security_hardening": [
+    "relative project-path-safe URLs",
+    "network-first app/model updates",
+    "old cache eviction",
+    "batch HTML escaping",
+    "safe report filenames",
+    "no clinical data exports in docs"
+  ]
+}
