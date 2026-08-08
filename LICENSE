@@ -1,0 +1,100 @@
+[
+  {
+    "report_id": "001_a_cbc",
+    "input": {
+      "WBC": 8.49,
+      "RBC": 4.37,
+      "HGB": 10.1,
+      "HCT": 29.9,
+      "MCV": 68.4,
+      "MCH": 23.1,
+      "MCHC": 33.8,
+      "PLT": 376.0
+    },
+    "expected_probability": 0.9809531249628367
+  },
+  {
+    "report_id": "002_a_cbc",
+    "input": {
+      "WBC": 9.16,
+      "RBC": 4.94,
+      "HGB": 12.3,
+      "HCT": 35.6,
+      "MCV": 72.1,
+      "MCH": 24.9,
+      "MCHC": 34.6,
+      "PLT": 232.0
+    },
+    "expected_probability": 0.9696667367687881
+  },
+  {
+    "report_id": "003_a_cbc",
+    "input": {
+      "WBC": 21.29,
+      "RBC": 4.46,
+      "HGB": 10.8,
+      "HCT": 32.9,
+      "MCV": 73.8,
+      "MCH": 24.2,
+      "MCHC": 32.8,
+      "PLT": 1.0
+    },
+    "expected_probability": 0.9652939138666576
+  },
+  {
+    "report_id": "109_a_cbc",
+    "input": {
+      "WBC": 1.74,
+      "RBC": 4.78,
+      "HGB": 10.9,
+      "HCT": 34.3,
+      "MCV": 71.8,
+      "MCH": 22.8,
+      "MCHC": 31.8,
+      "PLT": 28.0
+    },
+    "expected_probability": 0.9810481588640703
+  },
+  {
+    "report_id": "459_a_cbc",
+    "input": {
+      "WBC": 5.36,
+      "RBC": 2.73,
+      "HGB": 4.8,
+      "HCT": 18.6,
+      "MCV": 68.1,
+      "MCH": 17.6,
+      "MCHC": 25.8,
+      "PLT": 213.0
+    },
+    "expected_probability": 0.9926639611140942
+  },
+  {
+    "report_id": "251_h_cbc",
+    "input": {
+      "WBC": 5.16,
+      "RBC": 5.08,
+      "HGB": 16.7,
+      "HCT": 47.6,
+      "MCV": 93.7,
+      "MCH": 32.9,
+      "MCHC": 35.1,
+      "PLT": 208.0
+    },
+    "expected_probability": 0.16077406769212552
+  },
+  {
+    "report_id": "500_h_cbc",
+    "input": {
+      "WBC": 6.44,
+      "RBC": 4.97,
+      "HGB": 13.4,
+      "HCT": 41.0,
+      "MCV": 82.5,
+      "MCH": 27.0,
+      "MCHC": 32.7,
+      "PLT": 470.0
+    },
+    "expected_probability": 0.04284988219300884
+  }
+]
